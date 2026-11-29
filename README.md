@@ -97,6 +97,9 @@ the installer from the [Download page](https://spotifast.rocks/download/#windows
 If none of that fits, the Download page has
 [every other way to install](https://spotifast.rocks/download/#if-the-installer-doesnt-work).
 
+On macOS, Spotifast uses Metal for smoother scrolling on ProMotion displays,
+with OpenGL as a fallback when Metal cannot open the window.
+
 ## Start listening
 
 1. Register Spotifast with Spotify, as the sign-in screen shows: in the

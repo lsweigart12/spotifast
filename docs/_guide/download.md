@@ -40,6 +40,9 @@ With [Homebrew](https://brew.sh) it installs Spotifast through Homebrew.
 Without it, use the [Mac disk image](#mac-disk-image). One app runs on both
 Apple Silicon and Intel.
 
+On macOS Spotifast draws its window with Metal for smoother scrolling on
+ProMotion displays. If Metal cannot open the window, it falls back to OpenGL.
+
 ## Windows
 
 Download and run the installer. It needs no administrator password and adds
